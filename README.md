@@ -1,8 +1,8 @@
 ### Hi, I'm Nam 👋
 
-Fullstack Web Developer based in Da Nang, Vietnam — working at the intersection of **Web Systems** and **Real Estate / PropTech**.
+Fullstack Web Developer based in Da Nang, Vietnam - working at the intersection of **Web Systems** and **Real Estate / PropTech**.
 
-- 🔭 Currently building **LIVAGO** — an OTA accommodation booking platform (Backend with Java Spring Boot + Fullstack Admin Web with Next.js).
+- 🔭 Currently building **LIVAGO** - an OTA accommodation booking platform (Backend with Java Spring Boot + Fullstack Admin Web with Next.js).
 - 🛠️ Freelance focus: End-to-end SEO websites, project landing pages, and custom booking/management systems.
 - 🏢 Domain focus: Luxury real estate advisory & digital growth in Da Nang.
 - 📫 Open to startup collaborations, freelance web/system projects, and PropTech partnerships.
